@@ -5,7 +5,7 @@
  *
  * font: see http://freedesktop.org/software/fontconfig/fontconfig-user.html
  */
-static char *font = "Liberation Mono:pixelsize=12:antialias=true:autohint=true";
+static char *font = "CaskaydiaCove Nerd Font Mono:pixelsize=13:antialias=true:autohint=true";
 static int borderpx = 2;
 
 /*
@@ -16,7 +16,7 @@ static int borderpx = 2;
  * 4: value of shell in /etc/passwd
  * 5: value of shell in config.h
  */
-static char *shell = "/bin/sh";
+static char *shell = "/bin/bash";
 char *utmp = NULL;
 /* scroll program: to enable use a string like "scroll" */
 char *scroll = NULL;
@@ -94,36 +94,36 @@ char *termname = "st-256color";
 unsigned int tabspaces = 8;
 
 /* Terminal colors (16 first used in escape sequence) */
+
 static const char *colorname[] = {
-	/* 8 normal colors */
-	"black",
-	"red3",
-	"green3",
-	"yellow3",
-	"blue2",
-	"magenta3",
-	"cyan3",
-	"gray90",
+     /* 8 normal colors */
+    "#f5e0dc", // rosewater
+    "#f38ba8", // flamingo
+    "#a6e3a1", // green
+    "#f9e2af", // yellow
+    "#89b4fa", // blue
+    "#f5c2e7", // mauve
+    "#94e2d5", // teal
+    "#CDD6F4", // text  ← FIXED
 
-	/* 8 bright colors */
-	"gray50",
-	"red",
-	"green",
-	"yellow",
-	"#5c5cff",
-	"magenta",
-	"cyan",
-	"white",
+    /* 8 bright colors */
+    "#585b70", // subtext1
+    "#f38ba8", // flamingo bright
+    "#a6e3a1", // green bright
+    "#f9e2af", // yellow bright
+    "#89b4fa", // blue bright
+    "#f5c2e7", // mauve bright
+    "#94e2d5", // teal bright
+    "#ffffff", // white
 
-	[255] = 0,
+    [255] = 0,
 
-	/* more colors can be added after 255 to use with DefaultXX */
-	"#cccccc",
-	"#555555",
-	"gray90", /* default foreground colour */
-	"black", /* default background colour */
+    /* extra colors */
+    "#cccccc",
+    "#555555",
+    "#CDD6F4", /* default foreground (text) */
+    "#1E1E2E", /* default background */
 };
-
 
 /*
  * Default colors (colorname index)
